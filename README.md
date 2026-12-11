@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date: 09/10/2026
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -11,66 +11,52 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+STEP-1: Start the sketch command
 
- ### STEP-1:  Start the sketch command
+*Click Create Sketch and choose the Front plane, the vertical plane that faces you. *Draw a 2-Point Rectangle (R) with its bottom-right corner on the origin, so it extends to the left. *Press D to dimension it: 100 wide and 60 high. Click Finish Sketch.
 
-   Select Sketch > Create Sketch.
+STEP-2: Select the Sketch Plane
 
- ### STEP-2:  Select the Sketch Plane
+*Select the rectangle and press E for Extrude. *Extrude it backwards by the camera depth, which the drawing gives as 35 mm. *Set Operation to New Body.
 
-   Select the Front (XZ) Plane
+STEP-3: Create a Rectangle
 
-### STEP-3: Create a Rectangle 
+*Create a sketch on the front face of the body. *Draw a Center Diameter Circle (C) at the middle of the face, which is x = -50 and about halfway up. *Dimension it Ø50, then Finish Sketch. Press E and extrude the circle 20 mm outward, towards you. *Set Operation to Join.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+STEP-4: Extrude Rectangle in XZ Plane
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+*Create a sketch on the top face of the body. *In the screenshot you are looking straight down at it, with the lens sticking out at the bottom. *Shutter button: draw a 10 × 10 square near the left end. *The 15 dimension runs from the left edge of the body to the far side of the square, so the square sits 5 mm in from the left edge. *Dial: draw a Ø20 circle near the right end. Its centre is about 15 mm back from the front edge. Click Finish Sketch.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+STEP-5: Start the sketch command
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+*Select the square and extrude it 5 mm upward, with Operation set to Join. *Select the circle and extrude it 5 mm upward, also with Join.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+STEP-6: Select the Sketch Plane
+
+*Create a sketch on the top face. *Draw a rectangle for the block, 30 mm long along the camera, in the position shown in the drawing. *Extrude it 10 mm upward, with Operation set to Join. Create a sketch on the side face of the block (Image 8 shows this view). *Draw a right-angled triangle with the Line tool (L). *The slanted line runs from the top front corner of the block down to the top of the body, and the other two sides are vertical and horizontal. *Add a 45° angle dimension. This makes the triangle 10 × 10, matching the drawing. *Click Finish Sketch. Press E and select the triangle. *Set Operation to Cut and the extent to All (or use the block's width), so the front top edge of the block is removed. *This leaves the 45° sloped face.
+
+STEP-7: Create a CIRCLE
+
+Select Sketch >CIRCLE > CENTER CIRCLE.
+Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
+Click once to begin placing the CIRCLE.
+Type the Tab button and enter the value DIA 100mm .
+Click again to place the circle.
+Click Finish Sketch after completing.
+
+STEP-8: Extrude CIRCLE
+
+*Check the model against the isometric drawing: the lens, the button, the dial and the sloped prism block. *Optionally press A to apply an Appearance, then save the design.
+
+STEP-9: Start the sketch command
+
+Select Sketch > Create Sketch.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="1205" height="768" alt="Screenshot 2026-12-11 133517" src="https://github.com/user-attachments/assets/997683b2-1fb7-4e1f-8819-10a96943ffb3" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
